@@ -1,5 +1,23 @@
 Alguns links interessantes:
 
+* https://www.youtube.com/watch?v=jlkvzcG1UMk
+* https://www.youtube.com/watch?v=ODb8Uq5KEMw
+* https://www.youtube.com/watch?v=O8-oiSsZl1Y
+* https://www.youtube.com/watch?v=gizj4empiTE
+* https://www.youtube.com/watch?v=D9qhDaKHKEU
+* https://www.youtube.com/watch?v=3hZtBtZRriU
+* https://www.youtube.com/watch?v=TzYKdvOOvVk
+* https://www.youtube.com/user/NICbrvideos/videos
+* https://www.youtube.com/watch?v=_ExNmt12Bt8
+* https://www.youtube.com/watch?v=0lrdwPJnmLA
+* https://www.youtube.com/watch?v=3HncaI1wCYQ
+* https://www.youtube.com/watch?v=pjz_IWKLElM
+* https://www.youtube.com/watch?v=Fndmldc-9Wo
+* https://www.youtube.com/watch?v=haXDJQPbYs8
+* https://www.youtube.com/watch?v=jqXPWZsJ_-Y
+* https://www.youtube.com/watch?v=k2WlsRyhFZ8
+* https://www.youtube.com/watch?v=tbMynxmuSRE
+* https://www.youtube.com/watch?v=8j6nxOSmwsg
 * https://www.forbes.com/sites/jacobmorgan/2014/05/13/simple-explanation-internet-things-that-anyone-can-understand/#5795dd361d09
 * https://www.microsoft.com/pt-pt/internet-of-things/
 * https://www.cisco.com/c/en/us/solutions/internet-of-things/overview.html
@@ -33,4 +51,5 @@ Alguns links interessantes:
 * https://www.zdnet.com/article/what-is-the-internet-of-things-everything-you-need-to-know-about-the-iot-right-now/
 * http://nymag.com/selectall/2017/01/the-internet-of-things-dangerous-future-bruce-schneier.html
 * http://fortune.com/2014/12/04/how-to-invest-in-the-internet-of-things/
-
+* http://homepages.dcc.ufmg.br/~mmvieira/cc/papers/
+* http://sbrc2015.ufes.br/wp-content/uploads/Ch3.pdf
