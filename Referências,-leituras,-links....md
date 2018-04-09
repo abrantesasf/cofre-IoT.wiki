@@ -21,6 +21,7 @@ Alguns links interessantes:
 * https://www.forbes.com/sites/jacobmorgan/2014/05/13/simple-explanation-internet-things-that-anyone-can-understand/#5795dd361d09
 * https://www.microsoft.com/pt-pt/internet-of-things/
 * https://www.cisco.com/c/en/us/solutions/internet-of-things/overview.html
+* https://www.cisco.com/c/pt_br/solutions/internet-of-things/overview.html
 * http://computerworld.com.br/o-futuro-da-internet-things-sera-internet-everything
 * http://computerworld.com.br/node/56091
 * https://www.huffingtonpost.com/dave-evans/cisco-beyond-things-the-interne_b_3976104.html
