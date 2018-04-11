@@ -1,4 +1,4 @@
-#Ideia para introdução:
+# Ideia para introdução:
 Você já ouviu falar em Internet of Things? Esse conceito, traduzido como Internet das Coisas, merece atenção por seu potencial de mudar a forma como vivemos e trabalhamos.
 
 Como uma das iniciativas mais interessantes e inovadoras da Transformação Digital, a Internet das Coisas já encontrou espaço no mercado e deixou de ser uma simples ideia para se tornar realidade.
