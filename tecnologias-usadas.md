@@ -46,7 +46,7 @@ https://medium.com/system-it-solutions/internet-das-coisas-o-que-e-exemplos-b828
 Além de ligar e desligar pelo aplicativo no celular, o usuário pode ajustar a luz da lâmpada de acordo com uma música, configurar quando a luz deve desligar e ainda ajustar para que ela pisque quando alguém está ligando para seu número.
 
 
-
+http://tecnologia.ig.com.br/especial/2014-04-15/jaqueta-lampada-e-fechadura-veja-exemplos-do-potencial-da-internet-das-coisas.html
 
 
 
