@@ -2,7 +2,7 @@ provável que no futuro a internet das coisas seja uma realidade em praticamente
 
 Enquanto isso não acontece, sua maior aplicação ainda é em ambientes residenciais. É aqui onde podem ocorrer uma série de vulnerabilidades.
 
-De olho neste cenário, Jose Antonio de Souza Junior, head de Operações da UL do Brasil, empresa especializada em certificações e segurança, separou algumas dicas importantes para o melhor entendiento e segurança na adoção dessa tecnologia.
+Podemos ver a seguir algumas dicas para o melhor atendimento e segurança na adoção dessa tecnologia:
 
 1. Todo e qualquer dispositivo provido de tecnologia wireless (sem fio), também chamado de inteligente, está apto a se conectar à rede e, portanto, sujeito aos riscos de um ataque cibernético. Os eletrodomésticos inteligentes mais vulneráveis são: televisores, refrigeradores, sistemas de controle iluminação, aquecedores e condicionadores de ar e sistemas de entretenimento entre outros.
 
