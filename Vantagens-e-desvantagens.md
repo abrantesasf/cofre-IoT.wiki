@@ -13,7 +13,7 @@ Para as grandes empresas que demandam um contingente de profissionais para o con
 
 Um dos grandes benefícios da tecnologia IoT está na tomada de decisões, por permitir acesso a dados quase que em tempo real, possibilitando aos gestores acesso as informações mais precisas, garantindo ganho de tempo em respostas de feedback aos superiores e gerenciadores de negócios.
 
-### **Desvantagens** 
+## **Desvantagens** 
 
 A falta de privacidade, a segurança e a confiabilidade dos dados se apresenta como a maior desvantagem quando falamos em internet das coisas, tornando imperiosa a necessidade de soluções sólidas ao ponto de garantir a privacidade e segurança dos dados e informação das pessoas, possibilitando a existência da adoção de qualquer sistema de identificação de objetos.
 Com a tecnologia de protocolo de transmissão de endereços de dados IPV4 operando no seu limite de funcionamento, sendo que apenas um volume pequeno da internet e infraestrutura migrou para o IPV6, uma das desvantagens é a limitação de endereçamento de objetos.
@@ -21,3 +21,12 @@ Com a tecnologia de protocolo de transmissão de endereços de dados IPV4 operan
 A limitação do tempo das baterias dos sensores, também é outra desvantagem, pois a troca de baterias em milhões espalhados globalmente não é uma tarefa fácil e viável. Num conceito onde o tempo é a moeda de troca valiosa, torna-se necessário que a tecnologia acompanhe e que sensores e dispositivos se tornem autossustentável.
 
 Para que a internet das coisas tenha uma aceitação confiável, será necessário aplicação de soluções de segurança com maior credibilidade. A segurança e a privacidade é primordial para oferecer serviços de confidencialidade e integralidade das questões relacionadas com a identidades das pessoas, sendo de importância crucial para a proteção da sociedade como um todo.
+
+
+# **Referências:**
+* Vantagens da internet das coisas para o mundo corporativo:
+http://assespro-sp.org.br/2017/10/03/vantagens-da-intenet-das-coisas-para-o-mundo-corporativo/
+* Seminário de STI I - Licenciatura em STI - Universidade Atlântica: 
+http://ssti1-1112.wikidot.com/a-internet-das-coisas
+
+
