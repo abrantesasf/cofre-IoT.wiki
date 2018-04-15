@@ -1,6 +1,6 @@
 # **Vantagens e desvantagens da Internet das Coisas**
 
-Como em qualquer área e inovações tecnológica, na internet das coisas não é diferente, também tem suas vantagens e desvantagens.
+Como em qualquer área e inovações tecnológicas, na internet das coisas não é diferente, também tem suas vantagens e desvantagens.
 
 ## **Vantagens**
 
