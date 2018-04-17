@@ -29,6 +29,28 @@ Temos aqui uma lista de alvos possíveis de ataques mal intencionados
 
 10. E não custa dizer o óbvio: não revele sua senha em nenhuma hipótese porque sua privacidade pode estar em risco. O uso de senha de acesso é sempre essencial.
 
+Ataques cibernéticos
+
+1. Vírus
+Todos os dias, vários vírus são lançados na internet. São malwares, trojans, adwares e vários outros tipos que juntos têm o objetivo de prejudicar o internauta. Seja roubando informações, espionando, ou destruindo o equipamento do usuário, hackers são bastante criativos na hora de espalhar vírus online. 
+ 
+ 
+2. Roubo de dados e identidade
+O roubo de identidade acontece quando alguém frauda perfis dos usuários da web para ter algum tipo de vantagem. Seja para abrir cadastros, realizar transações bancárias ou criar uma conta falsa em perfis sociais, o estrago feito por roubos de dados pode ser bem maior do que o imaginado.
+ 
+ 
+3. Cyber bullying
+De acordo com uma pesquisa do Google, o cyber bullying é o maior perigo da internet. Abusos psicológicos pela web é uma grande realidade. Uma pesquisa realizada pela Intel Security mostrou que a maioria das crianças (66%) já viram práticas de comportamento cruel e intimidação nas mídias sociais, enquanto 21% dos entrevistados disseram já terem sido vítimas de cyber bullying. Meninos e meninas com idades entre 13 e 16 anos são a maior parte das vítimas.
+
+4. Pessoas mal intencionadas
+ Há também quem se aproxime de duas vítimas online na busca de falsos relacionamentos, que podem ser amorosas ou simples amizades. É preciso prestar atenção ao conhecer novas pessoas, e inclusive pedir prova da veracidade de informações pessoais. Alguns criminosos fazem amizades na web apenas para se aproveitar financeiramente das vítimas. 
+ 
+5. Espionagem
+Alguns hackers são capazes de ligar a web câmera de outros usuários com o objetivo de espionar quem está do outro lado da telinha. Há também que invada redes sociais em busca de informações. É muito importante elevar o nível de privacidade das suas contas. Já a web câmera, especialistas recomendam cobrir o dispositivo sempre que não estiver usando.  
+ 
+6. Vazamento de informações íntimas
+A dica é sempre a mesma. Tenha muito cuidado ao fazer fotos e vídeos íntimos. A maioria desse tipo de imagem é compartilhado por ex-parceiros. Para que ninguém tenha acesso aos seus arquivos no computador ou telefone, é preciso ficar atento aos meios que o criminoso pode usar para entrar em contato com suas coisas. Tenha sempre um bom antivírus instalado em seu dispositivo, e também um firewall atualizado, para impedir a ação dos hackers. 
+ 
 Principais cuidados para utilizar a internet das coisas:
 
 Manter os sistemas operacionais e drives atualizados.
